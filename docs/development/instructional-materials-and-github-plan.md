@@ -61,7 +61,7 @@ assets/
 
 `docs/development/` makes the planning status visible. `curriculum/` should contain only materials that have completed the relevant educator review.
 
-The [residential water-use prototype](prototypes/water-use-systems/README.md) is a new main-context draft for review. Earlier school/commercial prototypes, the original water case, feedback and controls, and the culminating-task packet are preserved under [supplementary resources](supplementary/school-and-commercial/README.md), not designated as residential units. The [Systems-Model Evidence Progression](systems-model-evidence-progression-proposal.md) is still a developer-facing proposal. All remain in `docs/development/` until educator review and testing.
+The [residential water-use prototype](prototypes/water-use-systems/README.md) and [air-pressure pathways prototype](prototypes/air-pressure-pathways/README.md) are new main-context drafts for review. Earlier school/commercial prototypes, the original water case, feedback and controls, and the culminating-task packet are preserved under [supplementary resources](supplementary/school-and-commercial/README.md), not designated as residential units. The [Systems-Model Evidence Progression](systems-model-evidence-progression-proposal.md) is still a developer-facing proposal. All remain in `docs/development/` until educator review and testing.
 
 ## Staged Public-GitHub Plan
 
@@ -98,4 +98,4 @@ The course developer still needs to choose the license, contribution policy, and
 
 ---
 
-_Last updated: 2026-10-17_
+_Last updated: 2026-11-23_

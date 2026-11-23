@@ -13,7 +13,7 @@ _Canonical developer-facing status brief._
 - **Systems-model status:** A developer-facing candidate outcome and evidence progression is prepared for review. It connects current and future work without selecting the final outcomes or assessment plan.
 - **Climate-context status:** An earlier non-home prototype is supplementary; climate is not selected as an essential strand.
 - **Materials life-cycle status:** An earlier library-based prototype is supplementary; materials are not selected as an essential strand.
-- **Air-and-ventilation status:** The earlier school-HVAC prototype is supplementary. A residential air model would require substantive rebuilding and review.
+- **Air-and-ventilation status:** The earlier school-HVAC prototype is supplementary. A new one-meeting [residential air-pressure pathways draft](prototypes/air-pressure-pathways/README.md) uses fictional home evidence to distinguish supported, possible, and unknown air paths; it remains review-only and does not select an air/IAQ strand.
 - **Water-use systems status:** A new two-meeting [residential draft](prototypes/water-use-systems/README.md) uses a fictional single-family home and a limited hot-water-path comparison. It is available for review, not selected for the final course map.
 - **Seasonal heat-pump status:** A two-meeting [residential draft](prototypes/seasonal-heat-pump/README.md) models powered heat transfer in two seasons; it awaits educator review and has no selected course placement.
 - **Culminating-task status:** The earlier learning-studio comparison packet is supplementary. No residential culminating assessment, outcomes, strands, or course map has been selected.
@@ -45,7 +45,7 @@ The intended classroom materials are defined at a category level:
 - Presentation content where it has a clear instructional purpose
 - Assessment tasks, student products, and rubrics
 
-The detailed format is described in the [Instructional Materials and GitHub Plan](instructional-materials-and-github-plan.md). The [residential water-use prototype](prototypes/water-use-systems/README.md) is the first newly home-centered lesson draft. The earlier school/commercial packets, including controls and the culminating-task comparison, remain [supplementary resources](supplementary/school-and-commercial/README.md). The [Systems-Model Evidence Progression](systems-model-evidence-progression-proposal.md) remains a developer-facing proposal. None is classroom-tested or a selected course unit.
+The detailed format is described in the [Instructional Materials and GitHub Plan](instructional-materials-and-github-plan.md). The [residential water-use prototype](prototypes/water-use-systems/README.md) and [air-pressure pathways prototype](prototypes/air-pressure-pathways/README.md) are new home-centered lesson drafts. The earlier school/commercial packets, including controls and the culminating-task comparison, remain [supplementary resources](supplementary/school-and-commercial/README.md). The [Systems-Model Evidence Progression](systems-model-evidence-progression-proposal.md) remains a developer-facing proposal. None is classroom-tested or a selected course unit.
 
 ## Next Development Work
 
@@ -62,4 +62,4 @@ The course developer approves consequential curriculum decisions. Documents in `
 
 ---
 
-_Last updated: 2026-10-17_
+_Last updated: 2026-11-23_

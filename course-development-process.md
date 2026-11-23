@@ -43,6 +43,7 @@ The following developer-facing documents record the current direction and should
 - [Systems-Model Evidence Progression](docs/development/systems-model-evidence-progression-proposal.md) — a review packet for comparing candidate course-level outcomes and evidence across the developing strands.
 - [Residential Water-Use Systems Prototype](docs/development/prototypes/water-use-systems/README.md) — two new home-centered draft lessons for educator review; placement in the nine-week map remains open.
 - [Seasonal Heat-Pump Transfer Model](docs/development/prototypes/seasonal-heat-pump/README.md) — two home-centered draft lessons on powered heat transfer for educator review; placement remains open.
+- [Residential Air-Pressure Pathways Prototype](docs/development/prototypes/air-pressure-pathways/README.md) — a one-meeting fictional-home model of wind, temperature difference, exhaust, and evidence limits; it is review-only and does not select an air/IAQ strand.
 - [Instructional Materials and GitHub Plan](docs/development/instructional-materials-and-github-plan.md) — the planned material types, repository structure, and decisions required before public release.
 
 ## Confirmed Project Decisions
@@ -143,4 +144,4 @@ The detailed output model and public-GitHub workflow are maintained in the [Inst
 
 ---
 
-_Last updated: 2026-10-17_
+_Last updated: 2026-11-23_
