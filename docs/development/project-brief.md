@@ -16,6 +16,7 @@ _Canonical developer-facing status brief._
 - **Air-and-ventilation status:** The earlier school-HVAC prototype is supplementary. A new one-meeting [residential air-pressure pathways draft](prototypes/air-pressure-pathways/README.md) uses fictional home evidence to distinguish supported, possible, and unknown air paths; it remains review-only and does not select an air/IAQ strand.
 - **Water-use systems status:** A new two-meeting [residential draft](prototypes/water-use-systems/README.md) uses a fictional single-family home and a limited hot-water-path comparison. It is available for review, not selected for the final course map.
 - **Seasonal heat-pump status:** A two-meeting [residential draft](prototypes/seasonal-heat-pump/README.md) models powered heat transfer in two seasons; it awaits educator review and has no selected course placement.
+- **Electricity timing status:** A two-meeting [home electricity timing draft](prototypes/home-electricity-timing/README.md) compares fictional hourly profiles; it awaits educator review and does not select an energy strand or placement.
 - **Culminating-task status:** The earlier learning-studio comparison packet is supplementary. No residential culminating assessment, outcomes, strands, or course map has been selected.
 - **Feedback-and-controls systems status:** The earlier school-centered draft is retained only in the supplementary folder; no main residential controls section is planned now.
 

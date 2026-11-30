@@ -44,6 +44,7 @@ The following developer-facing documents record the current direction and should
 - [Residential Water-Use Systems Prototype](docs/development/prototypes/water-use-systems/README.md) — two new home-centered draft lessons for educator review; placement in the nine-week map remains open.
 - [Seasonal Heat-Pump Transfer Model](docs/development/prototypes/seasonal-heat-pump/README.md) — two home-centered draft lessons on powered heat transfer for educator review; placement remains open.
 - [Residential Air-Pressure Pathways Prototype](docs/development/prototypes/air-pressure-pathways/README.md) — a one-meeting fictional-home model of wind, temperature difference, exhaust, and evidence limits; it is review-only and does not select an air/IAQ strand.
+- [Home Electricity Timing Model](docs/development/prototypes/home-electricity-timing/README.md) — two fictional-home lessons comparing electricity use over time; review-only with no selected placement.
 - [Instructional Materials and GitHub Plan](docs/development/instructional-materials-and-github-plan.md) — the planned material types, repository structure, and decisions required before public release.
 
 ## Confirmed Project Decisions
