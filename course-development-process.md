@@ -38,6 +38,7 @@ The following developer-facing documents record the current direction and should
 - [Project Brief](docs/development/project-brief.md) — the confirmed setting, current status, and decisions still needed.
 - [Residential Building Science Scope Review Packet](docs/development/residential-scope-reset-review-packet.md) — the approved residential scope and disposition of earlier drafts.
 - [Heat-Flow Thread Proposal](docs/development/heat-flow-thread-proposal.md) — the approved direction to develop heat flow as a recurring explanatory idea, without making it the course's sole organizer.
+- [Residential Heat-Flow Launch](docs/development/prototypes/residential-heat-flow-launch/README.md) — two fictional-home lessons introducing a heat path and an insulated-wall model; untested and review-only, with placement open.
 - [Supplementary School/Commercial Drafts](docs/development/supplementary/school-and-commercial/README.md) — preserved earlier cases, including heat flow, moisture, air, materials, climate, controls, the original water case, and culminating-task candidates; these are not the residential main sequence.
 - [Moisture Pathways Strand Proposal](docs/development/moisture-pathways-strand-proposal.md) — a candidate moisture strand and its boundaries; the essential-strand decision remains under review.
 - [Systems-Model Evidence Progression](docs/development/systems-model-evidence-progression-proposal.md) — a review packet for comparing candidate course-level outcomes and evidence across the developing strands.
@@ -45,6 +46,7 @@ The following developer-facing documents record the current direction and should
 - [Seasonal Heat-Pump Transfer Model](docs/development/prototypes/seasonal-heat-pump/README.md) — two home-centered draft lessons on powered heat transfer for educator review; placement remains open.
 - [Residential Air-Pressure Pathways Prototype](docs/development/prototypes/air-pressure-pathways/README.md) — a one-meeting fictional-home model of wind, temperature difference, exhaust, and evidence limits; it is review-only and does not select an air/IAQ strand.
 - [Home Electricity Timing Model](docs/development/prototypes/home-electricity-timing/README.md) — two fictional-home lessons comparing electricity use over time; review-only with no selected placement.
+- [Foundation Water Pathways](docs/development/prototypes/foundation-water-pathways/README.md) — two fictional-home lessons on runoff and capillary movement; review-only with no selected placement.
 - [Instructional Materials and GitHub Plan](docs/development/instructional-materials-and-github-plan.md) — the planned material types, repository structure, and decisions required before public release.
 
 ## Confirmed Project Decisions

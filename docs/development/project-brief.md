@@ -8,7 +8,7 @@ _Canonical developer-facing status brief._
 - **Classroom version first:** Teacher-led, then adapted for other formats after testing
 - **Residential subject:** The course developer approved an ordinary single-family home as the main subject and approved the corresponding [course-concept](../../middle-school-building-science-course-concept.md) wording. School/commercial cases are retained as [supplementary drafts](supplementary/school-and-commercial/README.md).
 - **Repository status:** The local workspace tracks the remote [Building Science Middle School Course repository](https://github.com/iwcs-tech/Building-Science-Middle-School-Course). New and modified project documents are validated, committed, and pushed while retaining their explicit draft and review-only status. A license has not yet been selected.
-- **Heat-flow status:** Approved for continued Phase 1 development as a recurring explanatory idea, not as the course's sole organizing concept. The earlier classroom-based prototype is supplementary; a residential version has not been built.
+- **Heat-flow status:** Approved for continued Phase 1 development as a recurring explanatory idea, not as the course's sole organizing concept. The earlier classroom-based prototype is supplementary. A two-meeting [residential heat-flow launch](prototypes/residential-heat-flow-launch/README.md) is an untested draft for educator review; placement remains open.
 - **Moisture-pathways status:** The earlier classroom/library prototype is supplementary. A residential strand remains a candidate and is not selected.
 - **Systems-model status:** A developer-facing candidate outcome and evidence progression is prepared for review. It connects current and future work without selecting the final outcomes or assessment plan.
 - **Climate-context status:** An earlier non-home prototype is supplementary; climate is not selected as an essential strand.
@@ -17,6 +17,7 @@ _Canonical developer-facing status brief._
 - **Water-use systems status:** A new two-meeting [residential draft](prototypes/water-use-systems/README.md) uses a fictional single-family home and a limited hot-water-path comparison. It is available for review, not selected for the final course map.
 - **Seasonal heat-pump status:** A two-meeting [residential draft](prototypes/seasonal-heat-pump/README.md) models powered heat transfer in two seasons; it awaits educator review and has no selected course placement.
 - **Electricity timing status:** A two-meeting [home electricity timing draft](prototypes/home-electricity-timing/README.md) compares fictional hourly profiles; it awaits educator review and does not select an energy strand or placement.
+- **Foundation water status:** A two-meeting [foundation water pathways draft](prototypes/foundation-water-pathways/README.md) compares runoff and capillary movement in fictional models; it awaits educator review and does not select a moisture strand or placement.
 - **Culminating-task status:** The earlier learning-studio comparison packet is supplementary. No residential culminating assessment, outcomes, strands, or course map has been selected.
 - **Feedback-and-controls systems status:** The earlier school-centered draft is retained only in the supplementary folder; no main residential controls section is planned now.
 
